@@ -27,3 +27,4 @@ class ParallelComposeMAS:
 		joined = "\n\n".join(segments)
 		final = self.integrator.act(system, joined)
 		return segments + [final]
+

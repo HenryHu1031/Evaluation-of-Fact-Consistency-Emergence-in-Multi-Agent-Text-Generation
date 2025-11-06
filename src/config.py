@@ -11,3 +11,4 @@ class Settings(BaseModel):
 	llm_timeout_seconds: int = int(os.getenv("LLM_TIMEOUT_SECONDS", "60"))
 
 settings = Settings()
+

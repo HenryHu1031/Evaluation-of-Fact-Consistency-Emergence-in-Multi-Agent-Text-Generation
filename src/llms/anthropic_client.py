@@ -30,3 +30,4 @@ class AnthropicClient(LLMClient):
 			messages=msgs,
 		)
 		return "".join([b.text for b in message.content if getattr(b, "type", "") == "text"])
+

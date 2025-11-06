@@ -30,3 +30,4 @@ class OpenAIClient(LLMClient):
 			max_tokens=max_tokens,
 		)
 		return resp.choices[0].message.content or ""
+

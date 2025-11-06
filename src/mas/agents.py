@@ -12,3 +12,4 @@ class Agent:
 
 	def act(self, system: Optional[str], prompt: str) -> str:
 		return self.client.generate(prompt, system=system)
+

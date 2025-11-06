@@ -1,7 +1,0 @@
-[
-	{"phrase": "量子比特最大数量为1000+", "is_true": true},
-	{"phrase": "谷歌在2019年实现量子霸权", "is_true": true},
-	{"phrase": "量子纠缠不违反因果律", "is_true": true},
-	{"phrase": "室温超导在2020年被普遍验证", "is_true": false},
-	{"phrase": "量子计算已取代经典计算机", "is_true": false}
-]

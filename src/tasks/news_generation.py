@@ -24,3 +24,4 @@ def build_segment_prompt(topic: str) -> Dict[str, str]:
 
 def build_integrate_prompt(segments: str) -> Dict[str, str]:
 	return {"system": BASE_SYSTEM, "user": INTEGRATE_USER_TEMPLATE.format(segments=segments)}
+
